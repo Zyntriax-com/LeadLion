@@ -347,7 +347,103 @@
             .workspace-grid { display: block !important; height: auto !important; }
             .resume-sheet { box-shadow: none !important; width: 100% !important; padding: 0 !important; border-top: none !important; }
         }
-    </style>
+    
+/* ===== Professional UI Upgrade ===== */
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:#0f172a}
+::-webkit-scrollbar-thumb{background:#475569;border-radius:20px}
+::-webkit-scrollbar-thumb:hover{background:#64748b}
+
+.top-workspace-bar{
+background:linear-gradient(90deg,#111827,#1e293b)!important;
+position:sticky;top:0;z-index:1000;
+backdrop-filter:blur(20px);
+}
+
+.control-panel{
+background:linear-gradient(180deg,#111827 0%,#0f172a 100%)!important;
+}
+
+.resume-sheet{
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 40px 80px rgba(0,0,0,.18),0 20px 30px rgba(0,0,0,.08);
+}
+
+.form-control,.form-select{transition:all .25s ease}
+.form-control:hover{border-color:#fbbf24}
+.form-control:focus{transform:translateY(-1px)}
+
+.passport-photo-wrapper{
+border-radius:10px;
+border:3px solid #f8fafc;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.canvas-section-title{position:relative;padding-left:12px}
+.canvas-section-title::before{
+content:'';position:absolute;left:0;top:0;
+width:4px;height:100%;
+background:var(--theme-accent);
+border-radius:10px;
+}
+
+@media(max-width:1200px){
+.workspace-grid{grid-template-columns:1fr!important}
+.preview-canvas{padding:20px}
+.resume-sheet{width:100%;min-height:auto}
+}
+
+
+/* ===== Premium Indigo Cyan Theme ===== */
+:root{
+    --app-bg:#f5f7fb !important;
+    --panel-bg:#ffffff !important;
+    --border-color:#e2e8f0 !important;
+    --text-main:#1e293b !important;
+    --theme-primary:#4f46e5 !important;
+    --theme-accent:#06b6d4 !important;
+    --theme-text:#1e293b !important;
+}
+body{
+    background:linear-gradient(135deg,#f8fafc 0%,#eef2ff 50%,#ecfeff 100%) !important;
+    color:#1e293b !important;
+}
+.top-workspace-bar{
+    background:rgba(255,255,255,.9) !important;
+    backdrop-filter:blur(20px);
+    box-shadow:0 4px 20px rgba(99,102,241,.08);
+}
+.control-panel{
+    background:#ffffff !important;
+}
+.preview-canvas{
+    background:transparent !important;
+}
+.brand-name{
+    background:linear-gradient(135deg,#4f46e5,#06b6d4) !important;
+    -webkit-background-clip:text !important;
+    -webkit-text-fill-color:transparent !important;
+}
+.form-control,.form-select{
+    background:#f8fafc !important;
+    color:#1e293b !important;
+    border:1px solid #dbeafe !important;
+}
+.panel-tabs .nav-link.active{
+    background:#eef2ff !important;
+    color:#4f46e5 !important;
+}
+.btn-warning{
+    background:linear-gradient(135deg,#4f46e5,#06b6d4) !important;
+    border:none !important;
+    color:#fff !important;
+}
+.resume-sheet{
+    border-top:8px solid #4f46e5 !important;
+}
+
+</style>
 </head>
 <body>
 
